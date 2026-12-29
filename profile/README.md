@@ -19,8 +19,8 @@ Planet Zoo 2 mods that work together. Start with BEAST, then add the ones you wa
 - **Questions or trouble?** Come and ask on [Discord](https://discord.gg/xZvnJqwAX9).
 - **Want to make your own?** Start with [BEAST's guide for modders](https://github.com/bendoerr-planetzoo2-mods/BEAST#for-modders).
 
+These mods are unofficial and aren't affiliated with Frontier Developments.
+
 ## Maintenance Commitment
 
 I am committing to maintain BEAST and its four mods for a minimum of 12 months (all of 2027), even if I stop playing. That means I'll make sure they continue to work with each game release, and I'll address issues and help troubleshoot.
-
-These mods are unofficial and aren't affiliated with Frontier Developments.
